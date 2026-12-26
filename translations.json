@@ -1,0 +1,146 @@
+{
+  "navFeatures": {
+    "ar": "المميزات",
+    "en": "Features"
+  },
+  "navUpdates": {
+    "ar": "التحديثات",
+    "en": "Updates"
+  },
+  "navFaq": {
+    "ar": "الأسئلة",
+    "en": "FAQ"
+  },
+  "navDownload": {
+    "ar": "تحميل البوت ↙",
+    "en": "Download bot ↙"
+  },
+  "heroTitle": {
+    "ar": "تحكّم أذكى.<br/><span class=\"gradient\">تجربة أقوى.</span>",
+    "en": "Smarter control.<br><span class=\"gradient\">Stronger experience.</span>"
+  },
+  "heroLead": {
+    "ar": "المكان الرسمي لمتابعة تحديثات <b>Husoun by ZAX</b>، تحميل أحدث نسخة، ومعرفة كل جديد في مكان واحد.",
+    "en": "The official home of <b>Husoun by ZAX</b>. Get the latest release, follow updates, and find everything in one place."
+  },
+  "heroButton": {
+    "ar": "↓ تحميل أحدث نسخة <span id=\"heroVersion\">V6</span>",
+    "en": "↓ Download latest version <span id=\"heroVersion\">V6</span>"
+  },
+  "explore": {
+    "ar": "استكشف التحديثات ←",
+    "en": "Explore updates ←"
+  },
+  "mini0": {
+    "ar": "◈ واجهة منظمة",
+    "en": "◈ Organized interface"
+  },
+  "mini1": {
+    "ar": "◈ تحديثات مستمرة",
+    "en": "◈ Regular updates"
+  },
+  "mini2": {
+    "ar": "◈ دعم Windows",
+    "en": "◈ Windows support"
+  },
+  "stat0": {
+    "ar": "مكان واحد لكل الإصدارات",
+    "en": "One place for releases"
+  },
+  "stat1": {
+    "ar": "صفحة متاحة للزيارة",
+    "en": "Always available"
+  },
+  "stat2": {
+    "ar": "النسخة المعروضة حاليًا",
+    "en": "Current release"
+  },
+  "heading0": {
+    "ar": "كل شيء في <em>متناولك</em>",
+    "en": "Everything at <em>your fingertips</em>"
+  },
+  "heading1": {
+    "ar": "آخر <em>التحديثات</em>",
+    "en": "Latest <em>updates</em>"
+  },
+  "heading2": {
+    "ar": "جاهز للتجربة؟",
+    "en": "Ready to get started?"
+  },
+  "heading3": {
+    "ar": "أسئلة <em>شائعة</em>",
+    "en": "Frequently asked <em>questions</em>"
+  },
+  "featureTitle0": {
+    "ar": "تنزيل سريع",
+    "en": "Quick downloads"
+  },
+  "featureTitle1": {
+    "ar": "سجل التحديثات",
+    "en": "Release notes"
+  },
+  "featureTitle2": {
+    "ar": "واجهة واضحة",
+    "en": "Clear experience"
+  },
+  "featureText0": {
+    "ar": "الوصول لرابط النسخة الحالية مباشرة من الموقع.",
+    "en": "Get the latest release from one official place."
+  },
+  "featureText1": {
+    "ar": "تعرف على ملاحظات الإصدارات الجديدة أولًا بأول.",
+    "en": "See what changed in each new version."
+  },
+  "featureText2": {
+    "ar": "تصميم عربي سريع وواضح، مناسب للاستخدام على الكمبيوتر.",
+    "en": "A fast, clear interface designed for desktop use."
+  },
+  "releaseDownload": {
+    "ar": "↓ الانتقال إلى التحميل",
+    "en": "↓ Go to download"
+  },
+  "downloadText": {
+    "ar": "حمّل النسخة المناسبة من مجلد التنزيلات الرسمي. قد يتطلب تشغيل البرنامج ترخيصًا صالحًا.",
+    "en": "Get the latest version from the official downloads folder. A valid license may be required to run the program."
+  },
+  "downloadBottom": {
+    "ar": "تحميل Husoun ↙",
+    "en": "Download Husoun ↙"
+  },
+  "faqQ0": {
+    "ar": "منين أحمّل آخر نسخة؟ <span>+</span>",
+    "en": "Where can I get the latest version? <span>+</span>"
+  },
+  "faqQ1": {
+    "ar": "هل الموقع بيشغّل البوت؟ <span>+</span>",
+    "en": "Can I run the bot on this website? <span>+</span>"
+  },
+  "faqQ2": {
+    "ar": "هل الموقع بيعرض بيانات الترخيص؟ <span>+</span>",
+    "en": "Does this site display license data? <span>+</span>"
+  },
+  "faqA0": {
+    "ar": "اضغط على زر التحميل في أعلى الصفحة أو في قسم آخر التحديثات.",
+    "en": "Use the download button at the top or in the latest updates section."
+  },
+  "faqA1": {
+    "ar": "لا، الموقع للتعريف بالإصدارات وتحميلها. تشغيل البوت بيكون على Windows.",
+    "en": "No. This website provides releases and downloads. The bot runs on Windows."
+  },
+  "faqA2": {
+    "ar": "لا. الموقع ثابت ولا يتصل بقاعدة بيانات التفعيل.",
+    "en": "No. This website does not connect to the license database."
+  },
+  "backTop": {
+    "ar": "العودة للأعلى ↑",
+    "en": "Back to top ↑"
+  },
+  "featureTitle3": {
+    "ar": "وقتك ليك، والذهب على البوت",
+    "en": "Your time back, gold on autopilot"
+  },
+  "featureText3": {
+    "ar": "ارتاح أو خلّص اللي وراك، وسيب البوت يتولى خطوات جمع الذهب تلقائيًا بدل المتابعة المستمرة.",
+    "en": "Take a break or focus on what matters while the bot handles gold collection steps automatically."
+  }
+}

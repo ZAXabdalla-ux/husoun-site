@@ -1,0 +1,20 @@
+{
+  "latest": {
+    "version": "V6",
+    "label": "أحدث إصدار متاح",
+    "date": "",
+    "url": "https://www.mediafire.com/folder/2yotqg7mzket8",
+    "notes": [
+      "تحسينات متواصلة على تجربة التشغيل",
+      "متابعة الإعلانات داخل البوت",
+      "إدارة النوافذ والدورات"
+    ],
+    "label_en": "Latest available release",
+    "notes_en": [
+      "Ongoing improvements to the experience",
+      "In-app announcement updates",
+      "Window and cycle management"
+    ]
+  },
+  "history": []
+}
